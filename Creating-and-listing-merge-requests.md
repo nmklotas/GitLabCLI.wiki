@@ -31,5 +31,5 @@ Merge requests can be listed using ```gitlab merge list``` command. Available pa
 
   --version           Display version information.
 
-  State (positional argument 0)      (Default: opened) Merge request state. Can be opened|merged|closed.
+  State (positional argument 0)      (Default: opened) Merge request state. Can be opened|merged|closed|all.
 ```
