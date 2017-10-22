@@ -25,6 +25,10 @@ It's required to specify username & password or token for GitLabCLI to authorize
                                   for merges.
 
   -l, --default-issues-label      Default GitLab issue labels. Used when creating & listing issues.
+
+  --help                          Display this help screen.
+
+  --version                       Display version information.
 ```
 
 gitlab configuration options can be using simple syntax:  
