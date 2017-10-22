@@ -1,6 +1,6 @@
 GitLab CLI supports lots of options to boost your productivity.
 
-Options are persisted here:
+Options are persisted here:  
 Windows: %LOCALAPPDATA%\gitlab\appsettings.json
 
 It's required to specify username & password or token for GitLabCLI to authorize you with GitLab.
